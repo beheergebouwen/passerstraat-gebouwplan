@@ -12,5 +12,6 @@ window.LK_CONFIG = {
   },
   building: "Passerstraat 9",                            // naam in de gedeelde lijst OVM_Indexaties (kolom Gebouw)
   noIsta: true,                                          // geen Ista-meters in dit gebouw
-  importFolder: "Passerstraat/Imports"                   // map voor originele importbestanden (Exact)
+  importFolder: "Passerstraat/Imports",                   // map voor originele importbestanden (Exact)
+  toegang: { locatie: "PASSERSTRAAT 5-9" }                 // pagina's Toegang en Werk (alleen lezen): locatie zoals in Toegang Beheer en de meldingen
 };
